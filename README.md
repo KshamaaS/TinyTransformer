@@ -116,19 +116,6 @@ your father ? DUKE OF YORK : O , my dear lord
 - Configurable max length
 - Clean WordPiece marker removal in output
 
-## Project Structure
-
-```
-.
-├── AML_Assignment3.ipynb          # Main notebook
-├── README.md                      # This file
-├── best_tiny_transformer.pt       # Saved model weights
-├── shakespeare_wordpiece_tokenizer.json  # Trained tokenizer
-├── training_curves.png            # Loss and perplexity plots
-├── average_attention_patterns.png # Attention visualizations
-└── requirements.txt               # Python dependencies
-```
-
 ## Installation & Usage
 
 ### Prerequisites
